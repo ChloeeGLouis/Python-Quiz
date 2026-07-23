@@ -1,0 +1,58 @@
+[
+  {
+    "question": "1. How do you say 'Hello' in Haitian Creole?",
+    "choices": [ "A. Bonjour", "B. Hola", "C. Alo", "D. Ciao" ],
+    "answer": "C"
+  },
+  {
+    "question": "2. How do you say 'Goodbye' in Haitian Creole?",
+    "choices": [ "A. Ciao", "B. Orevwa", "C. Bon nuit", "D. Adieu" ],
+    "answer": "B"
+  },
+  {
+    "question": "3. What does 'Mèsi' mean?",
+    "choices": [ "A. Thank you", "B. How are you?", "C. No problem", "D. Hello" ],
+    "answer": "A"
+  },
+  {
+    "question": "4. What does 'Souplè' mean?",
+    "choices": [ "A. Good afternoon", "B. Goodbye", "C. No thank you", "D. Please" ],
+    "answer": "D"
+  },
+  {
+    "question": "5. Which of these phrases does NOT mean 'How are you?'",
+    "choices": [ "A. Kote ou ye?", "B. Ki jan ou ye?", "C. Kijan sa ap mache?", "D. Kòman ou ye?" ],
+    "answer": "A"
+  },
+  {
+    "question": "6. What does the casual saying 'Sa k ap fet' mean?",
+    "choices": [ "A. Where are you?", "B. What are you doing?", "C. Where are you going?", "D. What's going on?" ],
+    "answer": "D"
+  },
+  {
+    "question": "7. If you want to say 'I'm hungry' in Haitian Creole, what do you say?",
+    "choices": [ "A. Mwen swaf", "B. Mwen grangou", "C. Mwen fatige", "D. Mwen anwiye" ],
+    "answer": "B"
+  },
+  {
+    "choice_comment": "'Jòn' is yellow, 'Jèn' means young.",
+    "question": "8. Which of these Haitian words is NOT a color?",
+    "choices": [ "A. Wouj", "B. Jèn", "C. Mawon", "D. Vèt" ],
+    "answer": "B"
+  },
+  {
+    "question": "9. How do you say 'pig' in Haitian Creole?",
+    "choices": [ "A. Chen", "B. Zwazo", "C. Bèf", "D. Kochon" ],
+    "answer": "D"
+  },
+  {
+    "question": "10. What does 'Mwen pa pale kreyòl byen' mean?",
+    "choices": [ "A. I love speaking Creole.", "B. I don't understand Creole at all", "C. I don't speak Creole well.", "D. I don't like speaking Creole" ],
+    "answer": "C"
+  },
+  {
+    "question": "11. When someone says, 'W ap konn jòj,' what is s/he trying to say?",
+    "choices": [ "A. Don't waste a good opportunity", "B. You'll see the consequences of your actions.", "C. Team work makes the dream work", "D. Not everything is as it seems" ],
+    "answer": "B"
+  }
+]
