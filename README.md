@@ -25,7 +25,7 @@ This project was built as a way to combine learning Python with practicing Haiti
 
 2. Navigate into the project folder: cd Python-Quiz
 
-3. Run the quiz: main.py
+3. Run the quiz: python3 main.py
 
 ## Why I Built This
 
