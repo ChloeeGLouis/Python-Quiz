@@ -19,8 +19,6 @@ This project was built as a way to combine learning Python with practicing Haiti
 
 ## Running the Quiz
 
-## Running the Quiz
-
 **Requirements:** Python 3 installed on your computer ([download here](https://www.python.org/downloads/) if you don't have it).
 
 1. Clone the repository: https://github.com/ChloeeGLouis/Python-Quiz.git
